@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "packageName": "com.theeagle.tv",
+  "versionCode": 71,
+  "versionName": "1.7.57",
+  "apkUrl": "https://github.com/shuqair99/EaglePro-Android-Updates/releases/download/android-71/THE_EAGLE_ANDROID_71.apk",
+  "sha256": "9e820cc163510c3e3acd8f3f635a9df35f926ebe2d31fb95fa967637e90dc9d0",
+  "releaseNotes": "تحديث V27.14 وتحسينات الراديو والتشغيل",
+  "mandatory": false
+}
