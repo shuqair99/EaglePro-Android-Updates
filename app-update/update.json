@@ -1,11 +1,11 @@
 {
   "enabled": true,
   "packageName": "com.theeagle.tv",
-  "versionCode": 82,
-  "versionName": "1.7.68",
-  "apkUrl": "https://github.com/shuqair99/EaglePro-Android-Updates/releases/download/android-82/THE_EAGLE_ANDROID_82.apk",
-  "sha256": "c5d588e429a6f25b2f6b0cb21170950aea4137562bfa99479bd955384f9371cc",
-  "releaseNotes": "",
+  "versionCode": 83,
+  "versionName": "1.7.69",
+  "apkUrl": "https://github.com/shuqair99/EaglePro-Android-Updates/releases/download/android-83/THE_EAGLE_ANDROID_83.apk",
+  "sha256": "616f85235472ff8d240779103cb09c27409faba889691cc1bd4ea6456b1f1cf2",
+  "releaseNotes": "Android 1.7.69 PERF",
   "mandatory": false,
   "windows": {
     "enabled": true,
