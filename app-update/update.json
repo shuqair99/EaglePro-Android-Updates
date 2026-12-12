@@ -1,11 +1,11 @@
 {
   "enabled": true,
   "packageName": "com.theeagle.tv",
-  "versionCode": 91,
-  "versionName": "1.7.77",
-  "apkUrl": "https://github.com/shuqair99/EaglePro-Android-Updates/releases/download/android-91/THE_EAGLE_ANDROID_91.apk",
-  "sha256": "6ba1dfbcd086b5b41a8d6cdb2b084be66d9ea2faf4eb8fca21e92b53d9923d62",
-  "releaseNotes": "TV Light",
+  "versionCode": 99,
+  "versionName": "1.7.85",
+  "apkUrl": "https://github.com/shuqair99/EaglePro-Android-Updates/releases/download/android-99/THE_EAGLE_ANDROID_99.apk",
+  "sha256": "08742c2c71c1e027bb8c2563db42110c78627fc94c0ef1b5c900ee6fe794bb3d",
+  "releaseNotes": "",
   "mandatory": false,
   "windows": {
     "enabled": true,
