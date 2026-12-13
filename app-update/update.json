@@ -1,11 +1,11 @@
 {
   "enabled": true,
   "packageName": "com.theeagle.tv",
-  "versionCode": 103,
-  "versionName": "1.7.89",
-  "apkUrl": "https://github.com/shuqair99/EaglePro-Android-Updates/releases/download/android-103/THE_EAGLE_ANDROID_103.apk",
-  "sha256": "3847475fd52e923e6f339ead270008e430bf8c6340120185ac6df2a9e30351df",
-  "releaseNotes": "Version 1.7.89",
+  "versionCode": 104,
+  "versionName": "1.7.90",
+  "apkUrl": "https://github.com/shuqair99/EaglePro-Android-Updates/releases/download/android-104/THE_EAGLE_ANDROID_104.apk",
+  "sha256": "7b026ed55f0fe81985d29d553245b77b3603d07d422ea19da1a185ea7a0b8504",
+  "releaseNotes": "Version 1.7.90",
   "mandatory": false,
   "windows": {
     "enabled": true,
