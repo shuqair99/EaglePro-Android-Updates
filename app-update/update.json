@@ -1,11 +1,11 @@
 {
   "enabled": true,
   "packageName": "com.theeagle.tv",
-  "versionCode": 127,
-  "versionName": "1.9.0",
-  "apkUrl": "https://github.com/shuqair99/EaglePro-Android-Updates/releases/download/android-127/THE_EAGLE_ANDROID_127.apk",
-  "sha256": "e9ed11acc599c6de3c81660280c23e0f9bba738c0f44e92a3f16326e4e72e337",
-  "releaseNotes": "Version 1.9.0",
+  "versionCode": 128,
+  "versionName": "1.9.1",
+  "apkUrl": "https://github.com/shuqair99/EaglePro-Android-Updates/releases/download/android-128/THE_EAGLE_ANDROID_128.apk",
+  "sha256": "e70918cfa55e7ee692f0cc5097f295e766468257d0f51f063531cbbfe938aa6b",
+  "releaseNotes": "Version 1.9.1",
   "mandatory": false,
   "windows": {
     "enabled": true,
