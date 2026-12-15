@@ -1,11 +1,11 @@
 {
   "enabled": true,
   "packageName": "com.theeagle.tv",
-  "versionCode": 122,
-  "versionName": "1.8.8",
-  "apkUrl": "https://github.com/shuqair99/EaglePro-Android-Updates/releases/download/android-122/THE_EAGLE_ANDROID_122.apk",
-  "sha256": "57140e3182e66fd701ca81a4a63811dcfab61e503e308921880af88569dbcf45",
-  "releaseNotes": "Version 1.8.8",
+  "versionCode": 123,
+  "versionName": "1.8.9",
+  "apkUrl": "https://github.com/shuqair99/EaglePro-Android-Updates/releases/download/android-123/THE_EAGLE_ANDROID_123.apk",
+  "sha256": "6309ca07bf4c1b544e8c339b71e5a4cda024bf123d960a430b0080c5cf00f1d3",
+  "releaseNotes": "Version 1.8.9",
   "mandatory": false,
   "windows": {
     "enabled": true,
