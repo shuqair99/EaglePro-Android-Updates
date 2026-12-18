@@ -1,11 +1,11 @@
 {
   "enabled": true,
   "packageName": "com.theeagle.tv",
-  "versionCode": 135,
-  "versionName": "1.9.8",
-  "apkUrl": "https://github.com/shuqair99/EaglePro-Android-Updates/releases/download/android-135/THE_EAGLE_ANDROID_135.apk",
-  "sha256": "b861e5412bab6fa0bcedfe5a77835886f4e94b590ff8dab6eacea2571d5ceb1e",
-  "releaseNotes": "Version 1.9.8",
+  "versionCode": 136,
+  "versionName": "1.9.9",
+  "apkUrl": "https://github.com/shuqair99/EaglePro-Android-Updates/releases/download/android-136/THE_EAGLE_ANDROID_136.apk",
+  "sha256": "c35d7c0dc78defde8e22941f62bcf56b71a76ccb9e352b63f350d6c4d6369015",
+  "releaseNotes": "Native Stage 5 - Android TV remote and seek bar",
   "mandatory": false,
   "windows": {
     "enabled": true,
