@@ -9,10 +9,10 @@
   "mandatory": false,
   "windows": {
     "enabled": true,
-    "versionName": "1.9.16",
-    "installerUrl": "https://github.com/shuqair99/EaglePro-Android-Updates/releases/download/windows-1.9.16/THE_EAGLE_PLAYER_1.9.16_x64.exe",
-    "sha256": "6b4bd6cd9774fb28fb96b5e9783de79af8e9f2cceb5e66ff9f6ba0d31a05910b",
-    "releaseNotes": "Android Radio Strip Fix",
+    "versionName": "1.9.17",
+    "installerUrl": "https://github.com/shuqair99/EaglePro-Android-Updates/releases/download/windows-1.9.17/THE_EAGLE_PLAYER_1.9.17_x64.exe",
+    "sha256": "cdf50a990fa1481d39f3e5f119116ed1cb92a0cc6dede35f11bfd21d7367ee4f",
+    "releaseNotes": "Android Radio Compact",
     "mandatory": false
   }
 }
