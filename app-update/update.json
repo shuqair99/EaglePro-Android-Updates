@@ -9,10 +9,10 @@
   "mandatory": false,
   "windows": {
     "enabled": true,
-    "versionName": "1.9.12",
-    "installerUrl": "https://github.com/shuqair99/EaglePro-Android-Updates/releases/download/windows-1.9.12/THE_EAGLE_PLAYER_1.9.12_x64.exe",
-    "sha256": "4caf9ad10a2e2ec4a2e59f6f3a053f6e8ffe25efc7c6207ffebcb60b21042245",
-    "releaseNotes": "Drive bitrate fix",
+    "versionName": "1.9.14",
+    "installerUrl": "https://github.com/shuqair99/EaglePro-Android-Updates/releases/download/windows-1.9.14/THE_EAGLE_PLAYER_1.9.14_x64.exe",
+    "sha256": "b2b0fe3b6a6fd253097c703c819ee35398348e2bd42f4a4ebdd7000e4f0fd110",
+    "releaseNotes": "Live Radio Song Fix",
     "mandatory": false
   }
 }
