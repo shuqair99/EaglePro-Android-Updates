@@ -1,11 +1,11 @@
 {
   "enabled": true,
   "packageName": "com.theeagle.tv",
-  "versionCode": 145,
-  "versionName": "1.9.18",
-  "apkUrl": "https://github.com/shuqair99/EaglePro-Android-Updates/releases/download/android-145/THE_EAGLE_ANDROID_145.apk",
-  "sha256": "0c05654a300ac8a3f91fb5c1c54346b4fed1539a11c7ec5fa58dc0bc977a930b",
-  "releaseNotes": "Server Active Connections",
+  "versionCode": 147,
+  "versionName": "1.9.20",
+  "apkUrl": "https://github.com/shuqair99/EaglePro-Android-Updates/releases/download/android-147/THE_EAGLE_ANDROID_147.apk",
+  "sha256": "d49c9ca3188a977fb5b184bbb66119a27c51743ce667f8f0be861024dae49d95",
+  "releaseNotes": "Android Phone Double Tap Fullscreen Exit",
   "mandatory": false,
   "windows": {
     "enabled": true,
