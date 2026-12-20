@@ -1,11 +1,11 @@
 {
   "enabled": true,
   "packageName": "com.theeagle.tv",
-  "versionCode": 141,
-  "versionName": "1.9.14",
-  "apkUrl": "https://github.com/shuqair99/EaglePro-Android-Updates/releases/download/android-141/THE_EAGLE_ANDROID_141.apk",
-  "sha256": "d3b561500b9b1e1ac28c8b0be0b54f409fc0ed55fed80dfd283bb3a4fd01ad93",
-  "releaseNotes": "Live Radio Song Fix",
+  "versionCode": 143,
+  "versionName": "1.9.16",
+  "apkUrl": "https://github.com/shuqair99/EaglePro-Android-Updates/releases/download/android-143/THE_EAGLE_ANDROID_143.apk",
+  "sha256": "3660131014308c21637831b3bedb1e670f2567e29202436df3c59b8203ee1dd9",
+  "releaseNotes": "Android Radio Strip Fix",
   "mandatory": false,
   "windows": {
     "enabled": true,
