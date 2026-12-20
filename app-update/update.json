@@ -9,10 +9,10 @@
   "mandatory": false,
   "windows": {
     "enabled": true,
-    "versionName": "1.9.17",
-    "installerUrl": "https://github.com/shuqair99/EaglePro-Android-Updates/releases/download/windows-1.9.17/THE_EAGLE_PLAYER_1.9.17_x64.exe",
-    "sha256": "cdf50a990fa1481d39f3e5f119116ed1cb92a0cc6dede35f11bfd21d7367ee4f",
-    "releaseNotes": "Android Radio Compact",
+    "versionName": "1.9.18",
+    "installerUrl": "https://github.com/shuqair99/EaglePro-Android-Updates/releases/download/windows-1.9.18/THE_EAGLE_PLAYER_1.9.18_x64.exe",
+    "sha256": "47858a0f33d409393ed5c3e60c0836bb738cb7196b2ce53d5a4e58e243b5a6cc",
+    "releaseNotes": "Server Active Connections",
     "mandatory": false
   }
 }
