@@ -9,10 +9,10 @@
   "mandatory": false,
   "windows": {
     "enabled": true,
-    "versionName": "1.9.27",
-    "installerUrl": "https://github.com/shuqair99/EaglePro-Android-Updates/releases/download/windows-1.9.27/THE_EAGLE_PLAYER_1.9.27_x64.exe",
-    "sha256": "ff23a315b94732899a6d760ddd27a2475352494fcb85945e9690b01fd9d74189",
-    "releaseNotes": "Sports API Settings and Smart Skip Intro",
+    "versionName": "1.9.28",
+    "installerUrl": "https://github.com/shuqair99/EaglePro-Android-Updates/releases/download/windows-1.9.28/THE_EAGLE_PLAYER_1.9.28_x64.exe",
+    "sha256": "7179289494db644c9032b909b0c18bf691c63b127e18950062d7f2681dffd502",
+    "releaseNotes": "Display Fix and Sports Improvements",
     "mandatory": false
   }
 }
