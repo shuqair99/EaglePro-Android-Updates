@@ -9,10 +9,10 @@
   "mandatory": false,
   "windows": {
     "enabled": true,
-    "versionName": "1.9.22",
-    "installerUrl": "https://github.com/shuqair99/EaglePro-Android-Updates/releases/download/windows-1.9.22/THE_EAGLE_PLAYER_1.9.22_x64.exe",
-    "sha256": "2e7c268d8743496a3015d94e05bc948e933acde26e5648855f3ee7da2d2522c8",
-    "releaseNotes": "Windows Radio MP3/MP4 Direct Buttons, Recording Continuity and Song Filename",
+    "versionName": "1.9.24",
+    "installerUrl": "https://github.com/shuqair99/EaglePro-Android-Updates/releases/download/windows-1.9.24/THE_EAGLE_PLAYER_1.9.24_x64.exe",
+    "sha256": "4b47f59eae42b0bbf1c88048864e33b3a65bb8da2c7784695638c1e5cbd519a6",
+    "releaseNotes": "GROQ Usage",
     "mandatory": false
   }
 }
