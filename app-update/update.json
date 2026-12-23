@@ -1,11 +1,11 @@
 {
   "enabled": true,
   "packageName": "com.theeagle.tv",
-  "versionCode": 153,
-  "versionName": "1.9.26",
-  "apkUrl": "https://github.com/shuqair99/EaglePro-Android-Updates/releases/download/android-153/THE_EAGLE_ANDROID_153.apk",
-  "sha256": "ab8892fa1f2d0964ce016232c75948395f498ae2f4ceb468ea0e181d35726146",
-  "releaseNotes": "Sports Hub and Smart Skip Intro",
+  "versionCode": 154,
+  "versionName": "1.9.27",
+  "apkUrl": "https://github.com/shuqair99/EaglePro-Android-Updates/releases/download/android-154/THE_EAGLE_ANDROID_154.apk",
+  "sha256": "ca18168a959f403191f492547b1bfa2681224ce7486526d3e32442b58357ceb2",
+  "releaseNotes": "Sports API Settings and Smart Skip Intro",
   "mandatory": false,
   "windows": {
     "enabled": true,
