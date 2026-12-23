@@ -1,11 +1,11 @@
 {
   "enabled": true,
   "packageName": "com.theeagle.tv",
-  "versionCode": 154,
-  "versionName": "1.9.27",
-  "apkUrl": "https://github.com/shuqair99/EaglePro-Android-Updates/releases/download/android-154/THE_EAGLE_ANDROID_154.apk",
-  "sha256": "ca18168a959f403191f492547b1bfa2681224ce7486526d3e32442b58357ceb2",
-  "releaseNotes": "Sports API Settings and Smart Skip Intro",
+  "versionCode": 155,
+  "versionName": "1.9.28",
+  "apkUrl": "https://github.com/shuqair99/EaglePro-Android-Updates/releases/download/android-155/THE_EAGLE_ANDROID_155.apk",
+  "sha256": "eada6d2bacd8d2f2e8ded11f4c6e8691f67ea3eff61dd5fa43a3a47049f826e2",
+  "releaseNotes": "Display Fix and Sports Improvements",
   "mandatory": false,
   "windows": {
     "enabled": true,
