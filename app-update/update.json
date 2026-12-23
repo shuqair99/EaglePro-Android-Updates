@@ -1,11 +1,11 @@
 {
   "enabled": true,
   "packageName": "com.theeagle.tv",
-  "versionCode": 147,
-  "versionName": "1.9.20",
-  "apkUrl": "https://github.com/shuqair99/EaglePro-Android-Updates/releases/download/android-147/THE_EAGLE_ANDROID_147.apk",
-  "sha256": "d49c9ca3188a977fb5b184bbb66119a27c51743ce667f8f0be861024dae49d95",
-  "releaseNotes": "Android Phone Double Tap Fullscreen Exit",
+  "versionCode": 151,
+  "versionName": "1.9.24",
+  "apkUrl": "https://github.com/shuqair99/EaglePro-Android-Updates/releases/download/android-151/THE_EAGLE_ANDROID_151.apk",
+  "sha256": "273fe6986d9fe4ee241822f34e690e31d6a893adee2a11d3aef546bb10e4e9fe",
+  "releaseNotes": "GROQ Usage",
   "mandatory": false,
   "windows": {
     "enabled": true,
