@@ -9,10 +9,10 @@
   "mandatory": false,
   "windows": {
     "enabled": true,
-    "versionName": "1.9.48",
-    "installerUrl": "https://github.com/shuqair99/EaglePro-Android-Updates/releases/download/windows-1.9.48/THE_EAGLE_PLAYER_1.9.48_x64.exe",
-    "sha256": "353ab983dbe3e337da4bca1ebc794ac3d35165acbd63c4b35353cf82aafcd07d",
-    "releaseNotes": "EAGLE PRO 1.9.48",
+    "versionName": "1.9.49",
+    "installerUrl": "https://github.com/shuqair99/EaglePro-Android-Updates/releases/download/windows-1.9.49/THE_EAGLE_PLAYER_1.9.49_x64.exe",
+    "sha256": "32c8ca37136ea712b82a6d42e4697a5bed64fd87a9fab53eb75cfa5117b8372e",
+    "releaseNotes": "1.9.49",
     "mandatory": false
   }
 }
