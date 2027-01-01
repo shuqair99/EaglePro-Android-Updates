@@ -1,18 +1,18 @@
 {
   "enabled": true,
   "packageName": "com.theeagle.tv",
-  "versionCode": 190,
-  "versionName": "1.9.63",
-  "apkUrl": "https://github.com/shuqair99/EaglePro-Android-Updates/releases/download/android-190/THE_EAGLE_ANDROID_190.apk",
-  "sha256": "7474124172118571dd151109b5d1a0da0cd7c9d74aebb4cdae21c5211d185ade",
-  "releaseNotes": "1.9.63",
+  "versionCode": 192,
+  "versionName": "1.9.65",
+  "apkUrl": "https://github.com/shuqair99/EaglePro-Android-Updates/releases/download/android-192/THE_EAGLE_ANDROID_192.apk",
+  "sha256": "0fadd6be09b5717ad293c6b41296c6ceee8bd244720adcdbcf2f797358a1d572",
+  "releaseNotes": "1.9.65",
   "mandatory": false,
   "windows": {
     "enabled": true,
-    "versionName": "1.9.63",
-    "installerUrl": "https://github.com/shuqair99/EaglePro-Android-Updates/releases/download/windows-1.9.63/THE_EAGLE_PLAYER_1.9.63_x64.exe",
-    "sha256": "c0c5409a77f83e2205b68cc3a924ae00ecfc1a22f6f9f6223d462275cdd677fb",
-    "releaseNotes": "1.9.63",
+    "versionName": "1.9.65",
+    "installerUrl": "https://github.com/shuqair99/EaglePro-Android-Updates/releases/download/windows-1.9.65/THE_EAGLE_PLAYER_1.9.65_x64.exe",
+    "sha256": "3ac6a4b392ef3677dd24b224dac17ce6a3a5c358e4f1609c1acc6059b4a7e4fc",
+    "releaseNotes": "1.9.65",
     "mandatory": false
   }
 }
